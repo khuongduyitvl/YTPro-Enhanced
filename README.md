@@ -41,7 +41,7 @@ Independent Android derivative of [YTPro by Prateek Chaubey](https://github.com/
 
 SHA-256:
 ```text
-6c5a44b7d09b06ecb427b11bd675e513db47a57ddda2325e2adb679819122edf
+85850e2470705681a6c098322cd21c9755e1b9f790cec180c5d2f175c422d9b4
 ```
 
 Windows PowerShell:
@@ -113,3 +113,8 @@ This repository distributes the application as an APK. Full Enhanced application
 
 Kho công khai chỉ phục vụ phân phối và hỗ trợ. Mã nguồn riêng của Enhanced không được công khai; mã nguồn thư viện và thông báo giấy phép được cung cấp theo điều kiện áp dụng. Việc rà soát giấy phép phụ thuộc và khả năng thay thế thư viện vẫn cần hoàn thiện. Không tuyên bố được tác giả gốc bảo trợ.
 
+
+
+### True Black OLED refresh / Cap nhat True Black OLED
+
+Version name and release tag remain **1.0.0**; Android versionCode is **2**. Option panels, download/history, settings and supported popups use pure black. System dialogs and external page UI may differ. Original signing certificate and download behavior are unchanged. See the updated release changelog.
