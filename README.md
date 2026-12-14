@@ -2,13 +2,13 @@
 
 Independent Android derivative of [YTPro by Prateek Chaubey](https://github.com/prateek-chaubey/YTPro), maintained by **khuongduyitvl**. This is the public distribution and support repository, not the upstream YTPro project or an official YouTube application.
 
-**[Download V1.0.0 APK](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/YTPro-Enhanced-V1.0.0.apk) · [Latest release](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/latest) · [Report an issue](https://github.com/khuongduyitvl/YTPro-Enhanced/issues)**
+**[Download V1.0.1 APK](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/YTPro-Enhanced-V1.0.1.apk) · [Latest release](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/latest) · [Report an issue](https://github.com/khuongduyitvl/YTPro-Enhanced/issues)**
 
 ## Release information / Thông tin phát hành
 
 | Item | Details |
 | --- | --- |
-| Version | 1.0.0 Official |
+| Version | 1.0.1 Official (versionCode 3) |
 | Release date | 14 December 2026 (UTC+7) |
 | Package | `com.khuongduyitvl.ytpro` |
 | Native ABIs | arm64-v8a, armeabi-v7a |
@@ -41,12 +41,12 @@ Independent Android derivative of [YTPro by Prateek Chaubey](https://github.com/
 
 SHA-256:
 ```text
-85850e2470705681a6c098322cd21c9755e1b9f790cec180c5d2f175c422d9b4
+2cb170e44fc75221eb0305d8cc1ea42c43bc09a5a1af7dea510f3d34d3789f0f
 ```
 
 Windows PowerShell:
 ```powershell
-Get-FileHash .\YTPro-Enhanced-V1.0.0.apk -Algorithm SHA256
+Get-FileHash .\YTPro-Enhanced-V1.0.1.apk -Algorithm SHA256
 ```
 
 Signing certificate SHA-256:
@@ -55,6 +55,15 @@ d15425cbac666422e0d1ac93d62292952b12963db915adb1b694c476ed583c1e
 ```
 
 Compare both against trusted release information before installation. / Đối chiếu với thông tin phát hành đáng tin cậy trước khi cài.
+
+## V1.0.1 Official / Bản phát hành mới
+
+- Hide or restore 12 YouTube Settings items / Ẩn hoặc khôi phục 12 mục cài đặt YouTube.
+- Default, cosmetic Premium or custom logo text; live preview / Logo mặc định, kiểu Premium hoặc chữ tùy chỉnh; xem trước trực tiếp.
+- Explicit Apply and shared Vietnamese/English settings / Nút Áp dụng và cấu hình dùng chung Việt/Anh.
+- True Black OLED; 6px gap before Enhanced Settings / Nền đen OLED; khoảng cách 6px trước nút cài đặt Enhanced.
+- Settings Fix: 7/7 user-reported Android checks; final spacing confirmed before release / Kiểm thử Settings Fix 7/7 theo báo cáo người dùng; kiểm tra khoảng cách trước phát hành.
+- [V1.0.0 archive / Phiên bản trước](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.0)
 
 ## Changelog / Nhật ký thay đổi
 
@@ -72,19 +81,19 @@ Initial independent release based on YTPro. / Bản phát hành độc lập đ�
 - Removed the JavaScript bridge method exposing WebView login cookies; integrated Gemini access was replaced with a link to the official Gemini service.
 - Introduced an independent package, signing certificate and public release channel.
 
-[Published changelog / Changelog đi kèm bản phát hành](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/CHANGELOG.md)
+[Published changelog / Changelog đi kèm bản phát hành](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/CHANGELOG.md)
 
 ## Downloads & release assets / Tệp phát hành
 
 | File | Purpose |
 | --- | --- |
-| [YTPro-Enhanced-V1.0.0.apk](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/YTPro-Enhanced-V1.0.0.apk) | Signed Android application |
-| [SHA256.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/SHA256.txt) | File integrity checks |
-| [CHANGELOG.md](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/CHANGELOG.md) | Release changes |
-| [LICENSE-YTPro-MIT.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/LICENSE-YTPro-MIT.txt) | Original YTPro MIT license |
-| [NOTICE.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/NOTICE.txt) | Copyright attribution |
-| [THIRD-PARTY-NOTICES.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/THIRD-PARTY-NOTICES.txt) | Dependency notices |
-| [LAME-LGPL-Source.zip](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/LAME-LGPL-Source.zip) | Corresponding LAME library source |
+| [YTPro-Enhanced-V1.0.1.apk](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/YTPro-Enhanced-V1.0.1.apk) | Signed Android application |
+| [SHA256.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/SHA256.txt) | File integrity checks |
+| [CHANGELOG.md](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/CHANGELOG.md) | Release changes |
+| [LICENSE-YTPro-MIT.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LICENSE-YTPro-MIT.txt) | Original YTPro MIT license |
+| [NOTICE.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/NOTICE.txt) | Copyright attribution |
+| [THIRD-PARTY-NOTICES.txt](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/THIRD-PARTY-NOTICES.txt) | Dependency notices |
+| [LAME-LGPL-Source.zip](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LAME-LGPL-Source.zip) | Corresponding LAME library source |
 
 ## Known limitations and security / Giới hạn và bảo mật
 
@@ -104,9 +113,9 @@ Theo dõi Releases để cập nhật; báo lỗi tại Issues của Enhanced, k
 
 - Original YTPro: Copyright © 2022 Prateek Chaubey. [Upstream project](https://github.com/prateek-chaubey/YTPro).
 - Enhanced modifications: Copyright © 2026 khuongduyitvl.
-- Original MIT terms and attribution are preserved in the [MIT license notice](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/LICENSE-YTPro-MIT.txt).
-- LAME 3.100 is distributed under its applicable LGPL terms: [corresponding library source](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/LAME-LGPL-Source.zip), including license materials.
-- Other dependencies: [Third-party notices](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.0/THIRD-PARTY-NOTICES.txt).
+- Original MIT terms and attribution are preserved in the [MIT license notice](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LICENSE-YTPro-MIT.txt).
+- LAME 3.100 is distributed under its applicable LGPL terms: [corresponding library source](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LAME-LGPL-Source.zip), including license materials.
+- Other dependencies: [Third-party notices](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/THIRD-PARTY-NOTICES.txt).
 - [Courtesy notification to the upstream author](https://github.com/prateek-chaubey/YTPro/issues/218).
 
 This repository distributes the application as an APK. Full Enhanced application source is private; third-party license obligations continue to apply, and dependency licensing and library replacement review remain outstanding. No upstream endorsement is claimed.
