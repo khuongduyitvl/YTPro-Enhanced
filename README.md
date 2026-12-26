@@ -1,42 +1,45 @@
 # YTPro Enhanced
 
-**[Tải APK V1.0.2 · Download APK](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.2/YTPro-Enhanced-V1.0.2.apk)** · [Release notes](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.2) · [Báo lỗi · Report an issue](https://github.com/khuongduyitvl/YTPro-Enhanced/issues)
+**[Tải APK V1.0.3 · Download APK](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.3/YTPro-Enhanced-V1.0.3.apk)** · [Release notes](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.3) · [Báo lỗi · Report an issue](https://github.com/khuongduyitvl/YTPro-Enhanced/issues)
 
 Ứng dụng Android do **khuongduyitvl** phát triển độc lập từ [YTPro của Prateek Chaubey](https://github.com/prateek-chaubey/YTPro). Ứng dụng không thuộc YouTube hay Google.
 
 **khuongduyitvl** maintains this independent Android app based on [Prateek Chaubey’s YTPro](https://github.com/prateek-chaubey/YTPro). YouTube and Google do not publish or endorse it.
 
-## V1.0.2 Official · Creator Mode
+## V1.0.3 Official · Settings & Cache
 
-| Android | V1.0.2 |
+| Android | V1.0.3 |
 | --- | --- |
-| APK | `YTPro-Enhanced-V1.0.2.apk` |
+| APK | `YTPro-Enhanced-V1.0.3.apk` |
 | Package | `com.khuongduyitvl.ytpro` |
-| versionCode | `4` |
+| versionCode | `5` |
 | CPU | arm64-v8a, armeabi-v7a |
+| Minimum Android | 5.0 (API 21); features depend on WebView and device |
 
-### Cập nhật và đăng video
+### Có gì mới · What's new
 
-1. Nếu đang dùng **V1.0.1 Official**, giữ nguyên ứng dụng. Tải APK ở đầu trang, đối chiếu SHA-256 rồi mở tệp và chọn **Cập nhật**. Nếu Android yêu cầu, chỉ cấp quyền cài đặt cho nguồn vừa dùng và tắt quyền sau khi cài.
-2. Chạm **+ Tạo** trên thanh tab, chọn **Tải video lên** hoặc **Tạo Shorts**. Sau khi chọn tệp, kiểm tra đúng kênh và quyền riêng tư trong YouTube rồi xác nhận đăng. Nếu máy thiếu ứng dụng YouTube, hãy chọn lại tệp trong Studio.
-3. Để ẩn hoặc hiện nút, mở **Cài đặt Enhanced → Tùy biến thanh tab → + Tạo nội dung**. Các mục Trực tiếp và Bài đăng mở YouTube để bạn tiếp tục bằng nút **+**. Bạn cũng có thể mở Studio và chỉnh sửa hồ sơ kênh.
+- Cài đặt toàn màn hình, điều hướng quay lại, bố cục đồng nhất và dòng bản quyền/phiên bản rõ hơn. / Full-screen settings with back navigation, aligned layout and a clearer version/copyright footer.
+- Hiển thị dung lượng cache có thể đo và nút xóa cache, không chủ đích xóa dữ liệu đăng nhập hay tải xuống. / Measured cache size and clear-cache control designed to preserve sign-in and downloads.
+- Tự kiểm tra GitHub khi mở app (tối đa mỗi 24 giờ; thử lại sau lỗi mạng). / Automatic GitHub release checks at launch, throttled to 24 hours, with retry after network failures.
+- Kiểm tra thủ công ngay trong app, không tự mở trình duyệt, thu nhỏ app hoặc gọi dừng phát. / Manual checks show an in-app result without launching a browser or requesting PiP/playback interruption.
+- Duy trì Creator Mode, tùy chỉnh giao diện, phát nền và tải xuống. / Retains Creator Mode, UI customizations, background playback and downloads.
 
-**YTPro Test** là ứng dụng riêng. Bạn không cần gỡ bản đó để cập nhật bản chính thức. Cài đặt và lịch sử của hai ứng dụng được lưu riêng.
+### Cài đặt · Installation
 
-### Update and publish a video
+Tải APK, kiểm tra SHA-256, mở tệp và chọn **Cập nhật** nếu đã dùng bản Official. Không gỡ bản cũ. Chỉ cấp quyền cài từ nguồn này khi cần. / Download the APK, verify SHA-256 and choose **Update** if an Official version is already installed. Do not uninstall it. Only allow installation from the selected source when necessary.
 
-1. Keep **V1.0.1 Official** installed. Download the APK above, compare its SHA-256, open it and choose **Update**. If Android asks, allow installation from the selected source and revoke that permission afterwards.
-2. Tap **+ Create**, then **Upload video** or **Create a Short**. Pick a file, review your channel and privacy settings in YouTube, then confirm publication. If the YouTube app is unavailable, pick the file again in Studio.
-3. Show or hide the button under **Enhanced settings → Customize tab bar → + Create**. For live streams or posts, use the shortcut and finish in YouTube with **+**. The menu also opens Studio and channel profile settings.
+**Không hỗ trợ x86 hoặc x86_64 (Intel/AMD).** / **x86 and x86_64 (Intel/AMD) are not supported.**
 
-**YTPro Test** can remain installed separately. Its preferences and history stay separate from the official app.
+### Creator Mode
+
+Chạm **+ Tạo / + Create** để chọn video hoặc Shorts; xác nhận đăng trong YouTube. Bật/tắt nút trong **Cài đặt Enhanced → Tùy biến thanh tab**. Các lối tắt Live, Post, Studio và hồ sơ kênh sử dụng ứng dụng/dịch vụ tương ứng. / Select video or Shorts, then confirm publishing in YouTube. Toggle Create in Enhanced settings → Customize tab bar. Live, Post, Studio and profile shortcuts use the respective services.
 
 ## Xác minh · Verification
 
 **APK SHA-256**
 
 ```text
-f9d5c9b098c807f3534bf7a951b96b8eb9eb85f7e37820180e34117110534384
+655451417b7025e3ee34f3808337723dec6fcc9aff4a74ebb96e9d4f15349067
 ```
 
 **Chứng chỉ ký · Signing certificate SHA-256**
@@ -46,7 +49,7 @@ d15425cbac666422e0d1ac93d62292952b12963db915adb1b694c476ed583c1e
 ```
 
 ```powershell
-Get-FileHash .\YTPro-Enhanced-V1.0.2.apk -Algorithm SHA256
+Get-FileHash .\YTPro-Enhanced-V1.0.3.apk -Algorithm SHA256
 ```
 
 Nếu mã băm khác hoặc Android báo xung đột chữ ký, hãy dừng cài đặt và kiểm tra nguồn tải.  
@@ -65,6 +68,8 @@ If the hash differs or Android reports a signature conflict, stop and check the 
 
 ## Nhật ký thay đổi · Changelog
 
+- **[V1.0.3](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.3)** — Settings toàn màn hình, quản lý cache, thông tin phiên bản và kiểm tra cập nhật trong app. / Full-screen settings, cache management, version footer and in-app update checks.
+
 - **[V1.0.2](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.2)** — Thêm nút Tạo có thể ẩn, chọn video và mở công cụ quản lý kênh. Cài đè V1.0.1 Official. / Adds an optional Create button, video picker and channel shortcuts. Updates V1.0.1 Official in place.
 - **[V1.0.1](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.1)** — Ẩn hoặc hiện 12 mục cài đặt, xem trước logo, tùy chỉnh chữ, thêm nút Áp dụng và chỉnh khoảng cách logo. / Adds controls for 12 settings, logo preview, custom text, Apply and improved logo spacing. The Premium style is cosmetic.
 - **[V1.0.0](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/tag/v1.0.0)** — Bản độc lập đầu tiên với giao diện song ngữ, điều khiển phát, MP3, ghép MP4, hàng đợi và lịch sử. Bản cập nhật OLED dùng versionCode 2. / First standalone release with bilingual controls, MP3, MP4 muxing, download queue and history. The OLED refresh uses versionCode 2.
@@ -79,10 +84,11 @@ Only download content you own or have permission to download. Byte-range recover
 
 ## Bản quyền và giấy phép · Credits and licenses
 
-- Original YTPro © 2022 Prateek Chaubey · [MIT license](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LICENSE-YTPro-MIT.txt) · [Author notification](https://github.com/prateek-chaubey/YTPro/issues/218)
-- Enhanced modifications © 2026 khuongduyitvl · [Attribution](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/NOTICE.txt)
-- LAME 3.100 · [LGPL library source and build materials](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/LAME-LGPL-Source.zip) · [Third-party notices](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.1/THIRD-PARTY-NOTICES.txt)
+**Enhanced modifications © 2026 Khương Duy – khuongduyitvl.**
 
-Thư viện LAME giữ nguyên từ V1.0.1. Kho này phục vụ phân phối APK và hỗ trợ. Mã nguồn dự án Enhanced được giữ riêng. Việc rà soát giấy phép phụ thuộc và khả năng thay thế thư viện vẫn đang tiếp diễn.
+Original YTPro © 2022 Prateek Chaubey · [Upstream MIT project](https://github.com/prateek-chaubey/YTPro) · [Author notification](https://github.com/prateek-chaubey/YTPro/issues/218).
 
-V1.0.2 uses the same LAME binaries as V1.0.1. This repository distributes APKs and provides support. The Enhanced project source remains private. Dependency licensing and library replacement review remain ongoing.
+- [MIT license and attribution / Giấy phép và ghi nhận](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.3/LICENSES-AND-NOTICES.txt)
+- [LAME 3.100 LGPL source and build materials](https://github.com/khuongduyitvl/YTPro-Enhanced/releases/download/v1.0.3/LAME-LGPL-Source.zip)
+
+Kho này chỉ phân phối APK và tài liệu giấy phép cần thiết. Mã nguồn đầy đủ của Enhanced và khóa ký không được tải lên. Quyền theo giấy phép của các thành phần bên thứ ba vẫn được bảo toàn. / This repository distributes APKs and licensing materials only. The full Enhanced project source and signing key are not uploaded. Third-party license rights are preserved. This does not claim an exhaustive dependency/license audit.
